@@ -1,5 +1,21 @@
 User-agent: *
 Allow: /
 
+# Explicit crawl access for answer engines
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
 # Sitemap Location
 Sitemap: https://ek5.co.in/sitemap.xml
